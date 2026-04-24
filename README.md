@@ -44,7 +44,7 @@ $$Z_{ij} = \exp\!\left(-\frac{\|x_i - a_j\|^2}{2\sigma^2}\right), \qquad B_{ij} 
 
 **Bước 1 — Cập nhật trọng tâm cụm:**
 
-$$M = \Lambda^{-1} F^\top B, \qquad \Lambda = \operatorname{diag}\!\left(\sum_i F_{ij}\right)$$
+$$M = \Lambda^{-1} F^\top B, \qquad \Lambda = \mathrm{diag}\!\left(\sum_i F_{ij}\right)$$
 
 **Bước 2 — Cập nhật ma trận phân cụm (điểm chưa nhãn):**
 
